@@ -3,6 +3,9 @@
 {{프로젝트 한 줄 소개}}
 프로젝트 소개는 [메인 README](https://github.com/Team-likelion-3rd-Project/likelion-devops-7th-3rd-Instructor)를 참고해주세요.
 
+## 📌 수강생 필독
+- **[프로젝트 진행 가이드](프로젝트-진행-가이드)** — 5주 로드맵, 회의 일정, 협업 규칙, 첫날 체크리스트 (발표 자료 포함)
+
 ## 문서 목록
 
 ### Start Here
